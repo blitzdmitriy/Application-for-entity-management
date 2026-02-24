@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <form>
+        <h2>Заполните анкетные даные</h2>
+        <div class="name-container">
+            <label for="name">Имя</label>
+            <input type="text" id="name" class="elements" name="name" required>
+        </div>
+        <div class="surname-container">
+            <label for="surname">Фамилия</label>
+            <input type="text" id="surname" class="elements" name="surname" required>
+        </div>
+        <div class="post-container">
+            <label for="post">Должность</label>
+            <select name="post" class="post elements" required>
+                <option disabled value="" selected>Выберите должность</option>
+                <option value="manager">Менеджер</option>
+                <option value="dev">Разработчик</option>
+                <option value="designer">Дизайнер</option>
+            </select>
+        </div>
+        <div class="radio-set">
+            <label for="status">Семейное положение</label>
+            <div class="status-container">
+                <input value="Женат/замужем" type="radio" name="status" class="status" required>
+                <span class="status-title">Женат/замужем</span>
+                <input value="Холост/не замужем" type="radio" name="status" class="status">
+                <span class="status-title">Холост/не замужем</span>
+            </div>
+        </div>
+        <div class="children-container">
+            <input type="checkbox" name="children" id="children">
+            <label for="children">Наличие детей</label>
+        </div>
+        <button class="btn-save">Сохранить</button>
+    </form>
+    <div class="table">
+        <h2>Анкета сотрудника</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Имя</th>
+                    <th>Фамилия</th>
+                    <th>Должность</th>
+                    <th>Семейное положение</th>
+                    <th>Наличие детей</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+            </tbody>
+        </table>
+    </div>
+
+</body>
+
+</html>
